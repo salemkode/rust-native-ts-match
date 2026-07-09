@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "esModuleInterop": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "types": ["jest", "node"],
+    "baseUrl": ".",
+    "paths": {
+      "tests/compat/src/types/*": ["node_modules/ts-pattern/dist/types/*.d.ts"],
+      "tests/compat/src/types": ["node_modules/ts-pattern/dist/types/index.d.ts"]
+    },
+    "noEmit": true
+  },
+  "include": [
+    "tests/compat/original/**/*.ts",
+    "tests/compat/local/**/*.ts"
+  ]
+}

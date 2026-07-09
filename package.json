@@ -1,0 +1,44 @@
+{
+  "name": "rust-native-ts-match",
+  "version": "1.0.0",
+  "description": "",
+  "main": "packages/node/index.js",
+  "bin": {
+    "native-ts-match": "packages/node/cli.js"
+  },
+  "scripts": {
+    "build:rust": "cargo build",
+    "patch:ts-pattern-types": "node scripts/patch-ts-pattern-types.js",
+    "sync:ts-pattern-tests": "node scripts/sync-ts-pattern-tests.js",
+    "test:unit": "cargo test && cargo build && node tests/transform.test.mjs",
+    "test:compat": "node tests/compat/run-compat-tests.cjs",
+    "test": "npm run test:unit && npm run test:compat",
+    "transform": "node packages/node/cli.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "peerDependencies": {
+    "@babel/core": ">=7",
+    "@react-native/metro-babel-transformer": "*"
+  },
+  "peerDependenciesMeta": {
+    "@babel/core": {
+      "optional": true
+    },
+    "@react-native/metro-babel-transformer": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "ts-pattern": "^5.9.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.7",
+    "@types/jest": "^30.0.0",
+    "jest": "^30.4.2",
+    "ts-jest": "^29.4.11",
+    "typescript": "^5.9.2"
+  }
+}

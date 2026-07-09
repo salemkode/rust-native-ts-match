@@ -1,0 +1,14 @@
+[package]
+name = "native-ts-match"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "native_ts_match"
+path = "src/lib.rs"
+
+[[bin]]
+name = "native-ts-match"
+path = "src/main.rs"
+
+[dependencies]

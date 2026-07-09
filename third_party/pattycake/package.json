@@ -1,0 +1,75 @@
+{
+  "name": "pattycake",
+  "version": "0.0.2",
+  "description": "Zero-runtime pattern matching",
+  "keywords": [
+    "pattern",
+    "matching",
+    "pattern-matching",
+    "typescript",
+    "match-with",
+    "match",
+    "switch",
+    "adt"
+  ],
+  "homepage": "https://github.com/aidenybai/pattycake#readme",
+  "bugs": {
+    "url": "https://github.com/aidenybai/pattycake/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/aidenybai/pattycake.git"
+  },
+  "funding": "https://github.com/sponsors/aidenybai",
+  "license": "MIT",
+  "author": "Zack Radisic, Aiden Bai",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "bump": "pnpm run build && pnpx bumpp && npm publish",
+    "test": "vitest --globals"
+  },
+  "prettier": "@vercel/style-guide/prettier",
+  "dependencies": {
+    "@babel/core": "^7.22.20",
+    "@babel/plugin-syntax-jsx": "^7.22.5",
+    "@babel/plugin-syntax-typescript": "^7.22.5",
+    "@babel/types": "^7.22.19",
+    "unplugin": "^1.4.0"
+  },
+  "devDependencies": {
+    "@babel/helper-plugin-utils": "^7.22.5",
+    "@babel/preset-typescript": "^7.22.15",
+    "@babel/traverse": "^7.22.20",
+    "@types/babel-plugin-syntax-jsx": "^6.18.0",
+    "@types/babel-types": "^7.0.12",
+    "@types/babel__core": "^7.20.2",
+    "@types/babel__helper-plugin-utils": "^7.10.1",
+    "@types/babel__traverse": "^7.20.2",
+    "@vercel/style-guide": "^5.0.1",
+    "babel-plugin-tester": "^11.0.4",
+    "bumpp": "^9.2.0",
+    "chalk": "^5.3.0",
+    "prettier": "^3.0.3",
+    "ts-pattern": "^5.0.5",
+    "tsup": "^7.2.0",
+    "typescript": "link:@vercel/style-guide/typescript",
+    "vite": "^4.4.9",
+    "vitest": "^0.34.4"
+  }
+}
